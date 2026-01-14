@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "assets": [
+    {
+      "id": "floor_stone",
+      "name": "Stone Floor",
+      "category": "floor",
+      "imageUrl": "/assets/tiles/floors/stone_floor.png",
+      "thumbnailUrl": "/assets/tiles/floors/stone_floor.png",
+      "width": 1,
+      "height": 1,
+      "tags": ["stone", "dungeon"]
+    },
+    {
+      "id": "floor_wood",
+      "name": "Wood Floor",
+      "category": "floor",
+      "imageUrl": "/assets/tiles/floors/wood_floor.png",
+      "thumbnailUrl": "/assets/tiles/floors/wood_floor.png",
+      "width": 1,
+      "height": 1,
+      "tags": ["wood", "indoor"]
+    },
+    {
+      "id": "floor_grass",
+      "name": "Grass",
+      "category": "floor",
+      "imageUrl": "/assets/tiles/floors/grass.png",
+      "thumbnailUrl": "/assets/tiles/floors/grass.png",
+      "width": 1,
+      "height": 1,
+      "tags": ["grass", "outdoor", "nature"]
+    },
+    {
+      "id": "wall_stone",
+      "name": "Stone Wall",
+      "category": "wall",
+      "imageUrl": "/assets/tiles/walls/stone_wall.png",
+      "thumbnailUrl": "/assets/tiles/walls/stone_wall.png",
+      "width": 1,
+      "height": 1,
+      "tags": ["stone", "dungeon", "wall"]
+    },
+    {
+      "id": "wall_wood",
+      "name": "Wood Wall",
+      "category": "wall",
+      "imageUrl": "/assets/tiles/walls/wood_wall.png",
+      "thumbnailUrl": "/assets/tiles/walls/wood_wall.png",
+      "width": 1,
+      "height": 1,
+      "tags": ["wood", "wall"]
+    },
+    {
+      "id": "wall_brick",
+      "name": "Brick Wall",
+      "category": "wall",
+      "imageUrl": "/assets/tiles/walls/brick_wall.png",
+      "thumbnailUrl": "/assets/tiles/walls/brick_wall.png",
+      "width": 1,
+      "height": 1,
+      "tags": ["brick", "wall"]
+    },
+    {
+      "id": "decoration_chair",
+      "name": "Chair",
+      "category": "decoration",
+      "imageUrl": "/assets/tiles/decorations/chair.png",
+      "thumbnailUrl": "/assets/tiles/decorations/chair.png",
+      "width": 1,
+      "height": 1,
+      "tags": ["furniture", "seating"]
+    },
+    {
+      "id": "decoration_table",
+      "name": "Table",
+      "category": "decoration",
+      "imageUrl": "/assets/tiles/decorations/table.png",
+      "thumbnailUrl": "/assets/tiles/decorations/table.png",
+      "width": 1,
+      "height": 1,
+      "tags": ["furniture"]
+    },
+    {
+      "id": "decoration_chest",
+      "name": "Chest",
+      "category": "decoration",
+      "imageUrl": "/assets/tiles/decorations/chest.png",
+      "thumbnailUrl": "/assets/tiles/decorations/chest.png",
+      "width": 1,
+      "height": 1,
+      "tags": ["container", "treasure"]
+    }
+  ]
+}
