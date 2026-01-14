@@ -49,8 +49,11 @@ export const useMapStore = create<MapStore>((set, get) => ({
         map: {
           ...state.map,
           tiles: newTiles,
-          metadata: {
+          metadata: state.map.metadata ? {
             ...state.map.metadata,
+            modified: new Date().toISOString(),
+          } : {
+            created: new Date().toISOString(),
             modified: new Date().toISOString(),
           },
         },
@@ -74,8 +77,11 @@ export const useMapStore = create<MapStore>((set, get) => ({
         map: {
           ...state.map,
           tiles: newTiles,
-          metadata: {
+          metadata: state.map.metadata ? {
             ...state.map.metadata,
+            modified: new Date().toISOString(),
+          } : {
+            created: new Date().toISOString(),
             modified: new Date().toISOString(),
           },
         },
@@ -90,7 +96,6 @@ export const useMapStore = create<MapStore>((set, get) => ({
       // Find and update tile
       for (const [key, tile] of newTiles.entries()) {
         if (tile.id === tileId) {
-          const oldTile = tile;
           const updatedTile = { ...tile, ...updates };
 
           // If position or layer changed, update the key
@@ -116,8 +121,11 @@ export const useMapStore = create<MapStore>((set, get) => ({
         map: {
           ...state.map,
           tiles: newTiles,
-          metadata: {
+          metadata: state.map.metadata ? {
             ...state.map.metadata,
+            modified: new Date().toISOString(),
+          } : {
+            created: new Date().toISOString(),
             modified: new Date().toISOString(),
           },
         },
@@ -167,8 +175,11 @@ export const useMapStore = create<MapStore>((set, get) => ({
       map: {
         ...state.map,
         name,
-        metadata: {
+        metadata: state.map.metadata ? {
           ...state.map.metadata,
+          modified: new Date().toISOString(),
+        } : {
+          created: new Date().toISOString(),
           modified: new Date().toISOString(),
         },
       },
